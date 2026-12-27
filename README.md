@@ -1,10 +1,10 @@
-# Proyecto 09: Movimiento Armónico Simple (MAS)
+# Simple Harmonic Motion
 
-**Dominio:** Física Matemática / Mecánica y Oscilaciones  
-**Estado:** FASE 1: ESTRUCTURA MINIMA CREADA / PENDIENTE DE ESPECIFICACION DETALLADA  
-**Gobernanza Raíz:** [../README.md](../README.md) | [../GOAL.md](../GOAL.md) | [../AGENTS.md](../AGENTS.md) | [../PLAN.md](../PLAN.md)
+**Dinámica, retrato de fase y conservación de energía**
 
----
+**Estado:** Estructura inicial; no hay dossier final publicado. · `TATTO-09`
+
+[Atlas de ingeniería visual](https://github.com/alonsoalvaradohr/engineering-visual-atlas) · [Objetivo](GOAL.md) · [Plan](PLAN.md)
 
 ## 1. Alcance Preliminar
 
@@ -32,3 +32,11 @@ Derivación dinámica de la ecuación del Movimiento Armónico Simple, solución
 ├── simulations/       # Modelos verificables (python, matlab)
 └── attachments/       # Entregables consolidados
 ```
+
+## Próximo entregable
+
+Cerrar la derivación dinámica, la lámina de retrato de fase y las pruebas de conservación de energía. No se declara una prueba ejecutada aún.
+
+---
+
+**Licencia:** [licencia publicada del Atlas (CERN-OHL-S-2.0)](https://github.com/alonsoalvaradohr/engineering-visual-atlas/blob/main/LICENSE). Este repositorio independiente no incorpora actualmente un archivo `LICENSE` propio; el enlace no amplía por sí mismo los permisos de reutilización.
