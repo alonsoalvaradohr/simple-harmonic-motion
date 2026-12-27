@@ -80,6 +80,16 @@ Los criterios son pendientes de trabajo, no certifican avances técnicos.
 
 ---
 
+## Contribuciones y comunidad
+
+[Guía de contribución](CONTRIBUTING.md) · [Código de conducta](CODE_OF_CONDUCT.md) · [Citación del repositorio](CITATION.cff)
+
+Las sugerencias y revisiones documentadas son bienvenidas mediante issues y pull requests. No se considera aceptado un cambio hasta satisfacer los criterios del proyecto.
+
+
+**Referencias técnicas:** [objetivo](GOAL.md) y [plan](PLAN.md). Los estándares y métodos previstos deben verificarse antes de declarar cumplimiento.
+
+
 ## Licencia y citación
 
 [Licencia CERN-OHL-S-2.0 del proyecto de referencia original](https://github.com/alonsoalvaradohr/linear-regulated-power-supply/blob/v1.0.0/LICENSE). Este repositorio independiente no incorpora actualmente un archivo LICENSE propio; el enlace no amplía por sí mismo los permisos de reutilización.
